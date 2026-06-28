@@ -34,7 +34,7 @@ class TilePuzzleSoln:
                 dif = ImageChops.difference(im2, im3)
                 if len(dfs) != 0:
                     if dfs[0] > dif:
-                        dfs.insert(dfs.index(df), dif)
+                        dfs.insert(dfs.index(0, dif)
                         ref['im3'] = im3
                     else:
                         dfs.append(dif)
